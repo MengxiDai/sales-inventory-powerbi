@@ -1,0 +1,21 @@
+# Large official samples and local download artifacts
+data/raw/*.bak
+data/raw/*.partial
+setup/
+
+# Local credentials and generated caches
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.tmp
+*.log
+
+# Power BI local cache
+.pbi/cache.abf
+.pbi/localSettings.json
+
+# Local originals and build dependencies
+.local/
+

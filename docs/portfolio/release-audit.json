@@ -1,0 +1,185 @@
+{
+  "checked_at_utc": "2026-12-23T23:11:29.563187+00:00",
+  "status": "local_publication_package_prepared",
+  "published_to_github": false,
+  "saved_pages": [
+    "Inventory",
+    "Purchasing",
+    "Sales",
+    "Customers"
+  ],
+  "pbix_copy_matches_source": true,
+  "follow_up_csv": {
+    "rows": 2,
+    "source_fields_preserved": true,
+    "action_populated": true
+  },
+  "relative_markdown_link_errors": [],
+  "every_included_file_below_25_mib": true,
+  "media": [
+    {
+      "file": "docs/evidence/videos/low-stock-follow-up.mp4",
+      "source_file": "session-recording-original.mp4",
+      "source_start_seconds": 20,
+      "source_end_seconds": 31,
+      "audio_removed": true,
+      "codec": "H.264",
+      "full_decode_check": "passed"
+    },
+    {
+      "file": "docs/evidence/videos/customer-performance-preview.mp4",
+      "source_file": "page-navigation-original.mp4",
+      "source_start_seconds": 6,
+      "source_end_seconds": 18,
+      "audio_removed": true,
+      "codec": "H.264",
+      "full_decode_check": "passed"
+    }
+  ],
+  "screenshot_source": "Actual Power BI Desktop window captures clipped to the report canvas in PDF; PNGs rendered from that PDF.",
+  "evidence_boundary": "SQL baseline screenshot and prior interactive handoff; no new SQL runtime or full interactive test rerun during packaging.",
+  "raw_recordings_included": false,
+  "importable_pad_solution_included": false,
+  "files_excluding_this_audit": [
+    {
+      "path": ".gitattributes",
+      "bytes": 124,
+      "sha256": "6033c6212cde130f93136c9f91ae08bc58b465f894daf1d28011618b6d906c94"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 312,
+      "sha256": "d1e9e5a4e128104afde08036be37fa5e147927af616e9d418d3a0de7a40e816d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4232,
+      "sha256": "1c596cdfcafd9c2c489cd895ef16eb973fcdecc668a73f1ae394a4a7b9681be9"
+    },
+    {
+      "path": "WWI_Inventory_Analysis.pbix",
+      "bytes": 4318354,
+      "sha256": "1c00a9a4415f8dc270933a953bf9d45d6a6c038e6fced615d354c27b5d47a960"
+    },
+    {
+      "path": "data/low_stock_follow_up_example.csv",
+      "bytes": 401,
+      "sha256": "8ae973d0c312a5dce49e8068af72c9e195fe5febfe3434ed7732383e756ed18a"
+    },
+    {
+      "path": "data/powerbi_low_stock_export.csv",
+      "bytes": 270,
+      "sha256": "e73c5d608db53817c63d49506c25926c48217bac0d128432210bb79bfb6b0b3b"
+    },
+    {
+      "path": "docs/evidence/inventory-validation-2026-10-18.png",
+      "bytes": 11356,
+      "sha256": "21e9484e09f905af8672a450201231c31c39212a67cbd1af7eff2ac8708803f8"
+    },
+    {
+      "path": "docs/evidence/power-automate-low-stock-run-2026-12-23.png",
+      "bytes": 191856,
+      "sha256": "25a2730877d8fede7420d987920931bec0b86d27c3a1b833ce115ec2a147aa93"
+    },
+    {
+      "path": "docs/evidence/sales-baseline-checks.png",
+      "bytes": 17416,
+      "sha256": "7b9391bb4e3a26a07a821906958e5e6af669fc16bf18e529c8c1d5e21df4e0fe"
+    },
+    {
+      "path": "docs/evidence/screenshots/customers.png",
+      "bytes": 836853,
+      "sha256": "9d63befe8683c59d241c6e9771efd4240789431055a22afe35324ca23a4dcef5"
+    },
+    {
+      "path": "docs/evidence/screenshots/inventory.png",
+      "bytes": 448892,
+      "sha256": "f91f0f60f8db609aa5c2ee88aebcb8e065bfab249511131249515ff9b4dc3f46"
+    },
+    {
+      "path": "docs/evidence/screenshots/purchasing.png",
+      "bytes": 577540,
+      "sha256": "29790ce7c2904bff53742de6cc490efba77317da309c93289146f52c457d72b6"
+    },
+    {
+      "path": "docs/evidence/screenshots/sales.png",
+      "bytes": 579817,
+      "sha256": "5442aa9de85a8a126053ababd0d94f2c658bf91547561853217811f48c860b84"
+    },
+    {
+      "path": "docs/evidence/videos/customer-performance-preview.mp4",
+      "bytes": 245717,
+      "sha256": "7cdf26663478c0d9dead9df3b32027cb1b4041e5740edd0b173632be7b406a05"
+    },
+    {
+      "path": "docs/evidence/videos/low-stock-follow-up.mp4",
+      "bytes": 349513,
+      "sha256": "2dd80567c2b896e0578505a766b3883ca46f24deb7463219c38cdfd112a3c146"
+    },
+    {
+      "path": "docs/portfolio/AUTOMATION.md",
+      "bytes": 2412,
+      "sha256": "74e1690001546e608b6a6c3352520496e10f8c1da6e89d26fbf4c639078869bd"
+    },
+    {
+      "path": "docs/portfolio/EVIDENCE.md",
+      "bytes": 2778,
+      "sha256": "ef473abe21b0142ea067150eeee2c4378d48e69229d33d7192385cd4bf09d213"
+    },
+    {
+      "path": "docs/portfolio/METRICS.md",
+      "bytes": 2163,
+      "sha256": "3a854f4ea8f4f8dc9431ace69c3cb18943c11cf22edbbfef5e6cb33439c4c1c0"
+    },
+    {
+      "path": "docs/portfolio/SETUP.md",
+      "bytes": 2531,
+      "sha256": "b0b383237b1476e51f027de3e610d4e92b0c7c0962b374a11c897c334faf4e38"
+    },
+    {
+      "path": "docs/portfolio/START_HERE_中文.md",
+      "bytes": 1776,
+      "sha256": "35431b1ab65e07437e7aa77e2f600053a2840285549fc5a0b26b61aca70296c4"
+    },
+    {
+      "path": "docs/portfolio/VALIDATION.md",
+      "bytes": 3012,
+      "sha256": "b73a13ef3c33a4b1483d5b8c7b3655ceeff1a1c5d515ec444bc2c72a3a000dc3"
+    },
+    {
+      "path": "output/pdf/WWI_Portfolio_Report.pdf",
+      "bytes": 1082140,
+      "sha256": "dae3a407cdf1e597c21cc76152864591351926f350233f23edfd9dba5b9779c6"
+    },
+    {
+      "path": "sources/Microsoft-samples-LICENSE.txt",
+      "bytes": 1142,
+      "sha256": "201f3705979e932c92cd3c6ddbddf4dc3c71dcc5a82089a1e4018227cfe1cf09"
+    },
+    {
+      "path": "sql/19_inventory_view_fixed_standalone.sql",
+      "bytes": 2563,
+      "sha256": "99d7e9f8572e73a9c5d6f583cc2b46af841363ae09da6ce14f9903f1fb94b4b9"
+    },
+    {
+      "path": "sql/23_create_open_purchase_lines_view.sql",
+      "bytes": 1550,
+      "sha256": "63fcb4f16f8440380695bef0e3f690e4d128e8433ef2295ceaa8b369eaeac30b"
+    },
+    {
+      "path": "sql/24_create_open_purchase_orders_view.sql",
+      "bytes": 1070,
+      "sha256": "c6a8908b7caed180a07590d3c179e8a928573976fb700924639deecb8b3e7a89"
+    },
+    {
+      "path": "sql/31_sales_baseline_checks.sql",
+      "bytes": 2860,
+      "sha256": "0573b969363a9a8f8a7bdb295b0ba08169e0b6f618dfff408d7f5248939523cf"
+    },
+    {
+      "path": "sql/32_create_sales_model_views.sql",
+      "bytes": 2914,
+      "sha256": "ede4650ed375c47f8f39155edf9e3b8d42585f6553362f7d1f7e06bee5a96d7b"
+    }
+  ]
+}

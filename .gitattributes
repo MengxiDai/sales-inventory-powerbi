@@ -1,0 +1,6 @@
+# Preserve the exact validated bytes across Windows checkouts.
+* -text
+*.pbix binary
+*.pdf binary
+*.png binary
+*.mp4 binary
