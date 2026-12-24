@@ -53,8 +53,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4232,
-      "sha256": "1c596cdfcafd9c2c489cd895ef16eb973fcdecc668a73f1ae394a4a7b9681be9"
+      "bytes": 4216,
+      "sha256": "7b70db751545a2a242408a3ba74b1b8223893f21bb951304c8fc4d1855f41ee0"
     },
     {
       "path": "WWI_Inventory_Analysis.pbix",
@@ -138,8 +138,8 @@
     },
     {
       "path": "docs/portfolio/START_HERE_中文.md",
-      "bytes": 1776,
-      "sha256": "35431b1ab65e07437e7aa77e2f600053a2840285549fc5a0b26b61aca70296c4"
+      "bytes": 1806,
+      "sha256": "95618dbf730fe62e9849229c8f572a51ec995293869b44ef02a3675048452472"
     },
     {
       "path": "docs/portfolio/VALIDATION.md",
@@ -181,5 +181,9 @@
       "bytes": 2914,
       "sha256": "ede4650ed375c47f8f39155edf9e3b8d42585f6553362f7d1f7e06bee5a96d7b"
     }
-  ]
+  ],
+  "documentation_revision": {
+    "updated_at_utc": "2026-12-24T00:44:00.498272+00:00",
+    "reason": "Rename repository to sales-inventory-powerbi and clarify README title. Data and media unchanged."
+  }
 }

@@ -17,7 +17,7 @@
 2. 解压发布包，把**解压后的文件和文件夹**上传到 GitHub 仓库根目录。直接上传 ZIP 只会得到一个压缩包，GitHub 不会替你展开，也不会把里面的 README 显示为仓库首页。
 3. GitHub 上再次检查 README 的图片、PDF和视频链接。
 
-发布仓库：[MengxiDai/wwi-sales-inventory-bi](https://github.com/MengxiDai/wwi-sales-inventory-bi)。本说明随发布包提供，当前在线内容以仓库的最新提交为准。
+发布仓库：[MengxiDai/sales-inventory-powerbi](https://github.com/MengxiDai/sales-inventory-powerbi)。本说明随发布包提供，当前在线内容以仓库的最新提交为准。
 
 ## 范围说明
 

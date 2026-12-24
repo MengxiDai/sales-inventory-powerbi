@@ -1,4 +1,4 @@
-# Wide World Importers | Sales, Inventory & Purchasing BI
+# Sales, Inventory & Purchasing Analytics
 
 **SQL Server · Power BI · DAX · Power Automate Desktop**
 
