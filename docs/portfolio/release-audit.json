@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T23:11:29.563187+00:00",
+  "checked_at_utc": "2026-12-24T00:52:39.487549+00:00",
   "status": "local_publication_package_prepared",
   "published_to_github": false,
   "saved_pages": [
@@ -34,10 +34,46 @@
       "audio_removed": true,
       "codec": "H.264",
       "full_decode_check": "passed"
+    },
+    {
+      "file": "docs/evidence/videos/report-page-navigation.mp4",
+      "source_file": "page-navigation-original.mp4",
+      "source_start_seconds": 0,
+      "source_end_seconds": 10,
+      "audio_removed": true,
+      "codec": "H.264",
+      "full_decode_check": "passed"
+    },
+    {
+      "file": "docs/evidence/videos/low-stock-csv-export.mp4",
+      "source_file": "session-recording-original.mp4",
+      "source_start_seconds": 6,
+      "source_end_seconds": 12,
+      "audio_removed": true,
+      "codec": "H.264",
+      "full_decode_check": "passed"
+    },
+    {
+      "file": "docs/evidence/videos/report-page-navigation.gif",
+      "source_file": "page-navigation-original.mp4",
+      "source_start_seconds": 0,
+      "source_end_seconds": 8,
+      "audio_removed": true,
+      "codec": "GIF",
+      "full_decode_check": "passed"
+    },
+    {
+      "file": "docs/evidence/videos/low-stock-follow-up.gif",
+      "source_file": "session-recording-original.mp4",
+      "source_start_seconds": 20,
+      "source_end_seconds": 29,
+      "audio_removed": true,
+      "codec": "GIF",
+      "full_decode_check": "passed"
     }
   ],
   "screenshot_source": "Actual Power BI Desktop window captures clipped to the report canvas in PDF; PNGs rendered from that PDF.",
-  "evidence_boundary": "SQL baseline screenshot and prior interactive handoff; no new SQL runtime or full interactive test rerun during packaging.",
+  "evidence_boundary": "Recordings show report navigation, CSV export and PAD completion. SQL baseline screenshots and prior interaction handoff support the other checks; no new SQL runtime or full interactive test rerun during packaging.",
   "raw_recordings_included": false,
   "importable_pad_solution_included": false,
   "files_excluding_this_audit": [
@@ -53,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4216,
-      "sha256": "7b70db751545a2a242408a3ba74b1b8223893f21bb951304c8fc4d1855f41ee0"
+      "bytes": 18098,
+      "sha256": "3dc52f2f2f7f8de92a9ee998c831255fed120230970b9b4af6801e9bb40c2c27"
     },
     {
       "path": "WWI_Inventory_Analysis.pbix",
@@ -112,9 +148,29 @@
       "sha256": "7cdf26663478c0d9dead9df3b32027cb1b4041e5740edd0b173632be7b406a05"
     },
     {
+      "path": "docs/evidence/videos/low-stock-csv-export.mp4",
+      "bytes": 186605,
+      "sha256": "9e186498226537b1f6e65f3a3474d02d68667258a37b0bde3818240c9759ae9f"
+    },
+    {
+      "path": "docs/evidence/videos/low-stock-follow-up.gif",
+      "bytes": 718524,
+      "sha256": "1c8a052c5c1fd36a2e809a6c4bf37998ed0d6fca2424058116b4329ae3c8e042"
+    },
+    {
       "path": "docs/evidence/videos/low-stock-follow-up.mp4",
       "bytes": 349513,
       "sha256": "2dd80567c2b896e0578505a766b3883ca46f24deb7463219c38cdfd112a3c146"
+    },
+    {
+      "path": "docs/evidence/videos/report-page-navigation.gif",
+      "bytes": 1981501,
+      "sha256": "050add56c09a2f1fd0a491107dc3971b31e93095afedcbb2ec5608a647a9db6d"
+    },
+    {
+      "path": "docs/evidence/videos/report-page-navigation.mp4",
+      "bytes": 394267,
+      "sha256": "25ffb0c36a0a8b3cc0ef63cb9a9ab0e2b8c6b2de5c2333a804a18c09b275f86c"
     },
     {
       "path": "docs/portfolio/AUTOMATION.md",
@@ -123,8 +179,8 @@
     },
     {
       "path": "docs/portfolio/EVIDENCE.md",
-      "bytes": 2778,
-      "sha256": "ef473abe21b0142ea067150eeee2c4378d48e69229d33d7192385cd4bf09d213"
+      "bytes": 4558,
+      "sha256": "08c4802104104f3ec8a11c9b101066f0415cced24396236e5eb7f9dd2832be22"
     },
     {
       "path": "docs/portfolio/METRICS.md",
@@ -138,8 +194,8 @@
     },
     {
       "path": "docs/portfolio/START_HERE_中文.md",
-      "bytes": 1806,
-      "sha256": "95618dbf730fe62e9849229c8f572a51ec995293869b44ef02a3675048452472"
+      "bytes": 1864,
+      "sha256": "eb2fc82743a94174cb4698a2f84b1d56a7cefe3820fa25647e90d0cd4e762256"
     },
     {
       "path": "docs/portfolio/VALIDATION.md",
@@ -181,9 +237,5 @@
       "bytes": 2914,
       "sha256": "ede4650ed375c47f8f39155edf9e3b8d42585f6553362f7d1f7e06bee5a96d7b"
     }
-  ],
-  "documentation_revision": {
-    "updated_at_utc": "2026-12-24T00:44:00.498272+00:00",
-    "reason": "Rename repository to sales-inventory-powerbi and clarify README title. Data and media unchanged."
-  }
+  ]
 }
